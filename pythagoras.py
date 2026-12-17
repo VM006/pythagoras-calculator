@@ -14,5 +14,9 @@ sum_of_squares = side_a_squared + side_b_squared
 # Calculate the square root to find the hypotenuse
 hypotenuse = math.sqrt(sum_of_squares)
 
-# Display the result
+# Calculate the area of the right-angled triangle
+area = (side_a * side_b) / 2
+
+# Display the results
 print("The length of the hypotenuse is:", hypotenuse)
+print("The area of the triangle is:", area)
